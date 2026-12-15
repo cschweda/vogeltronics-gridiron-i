@@ -1,7 +1,7 @@
 {
   "name": "vogeltronics-gridiron",
   "version": "0.2.0",
-  "description": "GRIDIRON \u2014 VogelTronics Electronic Football (1977). A solo, keyboard-first web recreation.",
+  "description": "GRIDIRON — VogelTronics Electronic Football (1977). A solo, keyboard-first web recreation.",
   "license": "MIT",
   "author": "Chris Schweda",
   "type": "module",
@@ -16,7 +16,7 @@
   },
   "devDependencies": {
     "typescript": "^7.0.2",
-    "vite": "^8.1.5",
+    "vite": "^8.4.4",
     "vitest": "^4.1.10"
   }
 }
